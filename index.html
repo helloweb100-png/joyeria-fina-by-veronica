@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Joyería Fina by Verónica | Pulseras y aretes en oro laminado 18k</title>
+<meta name="description" content="Joyería fina en oro laminado de 18k: pulseras y aretes con diseños únicos para lucir todos los días o regalar. Mira la colección y pide por WhatsApp.">
+<meta name="theme-color" content="#FBEDE8">
+<meta name="robots" content="index, follow">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Joyería Fina by Verónica">
+<meta property="og:title" content="Joyería Fina by Verónica | Oro laminado de 18k">
+<meta property="og:description" content="Pulseras y aretes en oro laminado de 18k que se ven de lujo. Descubre la colección y pide por WhatsApp.">
+<meta property="og:image" content="assets/img/coleccion-poster.jpg">
+<meta property="og:image:alt" content="Póster de la colección de Joyería Fina by Verónica con pulseras y aretes de oro laminado 18k">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Joyería Fina by Verónica | Oro laminado de 18k">
+<meta name="twitter:description" content="Pulseras y aretes en oro laminado de 18k para brillar todos los días o regalar.">
+<meta name="twitter:image" content="assets/img/coleccion-poster.jpg">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%236B2D30'/%3E%3Ctext x='32' y='45' font-size='40' text-anchor='middle' font-family='Georgia,serif' font-style='italic' fill='%23EBD08F'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/corona.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Jost:wght@300..600&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="assets/img/pulsera-charms.jpg" fetchpriority="high">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "JewelryStore",
+  "name": "Joyería Fina by Verónica",
+  "description": "Joyería fina en oro laminado de 18k: pulseras y aretes con diseños únicos para lucir todos los días o regalar.",
+  "telephone": "+52 744 452 2913",
+  "image": "assets/img/coleccion-poster.jpg"
+}
+</script>
+</head>
+<body>
+
+<!-- Símbolos SVG reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="sp" viewBox="0 0 24 24"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></symbol>
+    <symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- Barra de progreso -->
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- Cargador -->
+<div id="loader" role="status" aria-live="polite" aria-label="Cargando Joyería Fina by Verónica">
+  <div class="loader__half loader__half--l"></div>
+  <div class="loader__half loader__half--r"></div>
+  <div class="loader__seam"></div>
+  <div class="loader__center">
+    <div class="loader__ring">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring-bg" cx="60" cy="60" r="54"/><circle class="ring-fg" cx="60" cy="60" r="54" pathLength="1"/></svg>
+      <span class="crown crown--loader" aria-hidden="true"></span>
+      <i class="orbit" style="--d:0s"></i><i class="orbit" style="--d:-1s"></i><i class="orbit" style="--d:-2s"></i>
+    </div>
+    <div class="loader__count" aria-hidden="true"><span id="loaderNum">0</span></div>
+    <p class="loader__text">Abriendo tu vitrina…</p>
+  </div>
+</div>
+
+<!-- Cursor personalizado (lo activa JS en dispositivos con puntero fino) -->
+
+<!-- Encabezado -->
+<header class="header" id="header">
+  <a class="brand" href="#inicio" aria-label="Joyería Fina by Verónica, ir al inicio">
+    <span class="crown crown--sm" aria-hidden="true"></span>
+    <span class="brand__t"><b>Joyería Fina</b><i>by Verónica</i></span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#coleccion">Colección</a>
+    <a href="#oro">Oro 18k</a>
+    <a href="#momentos">Momentos</a>
+    <a href="#como-pedir">Cómo pedir</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="btn btn--primary btn--sm header__cta" href="#contacto" data-wa data-magnetic data-msg="Hola, vi su página y me gustaría ver sus piezas de oro laminado 18k."><span class="btn__t">Escríbenos</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span></button>
+</header>
+
+<!-- Menú móvil -->
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__sparks" data-sparkles="10" aria-hidden="true"></div>
+  <nav aria-label="Menú móvil">
+    <a href="#coleccion" style="--k:0">Colección</a>
+    <a href="#oro" style="--k:1">Oro 18k</a>
+    <a href="#momentos" style="--k:2">Momentos</a>
+    <a href="#como-pedir" style="--k:3">Cómo pedir</a>
+    <a href="#preguntas" style="--k:4">Preguntas</a>
+    <a href="#contacto" style="--k:5">Contacto</a>
+  </nav>
+  <a class="btn btn--gold" href="#contacto" data-wa data-msg="Hola, vi su página y me gustaría ver sus piezas de oro laminado 18k." style="--k:6"><span class="btn__t">Escríbenos por WhatsApp</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+</div>
+
+<div class="page">
+<main id="contenido">
+
+<!-- 1 · HERO -->
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+  <div class="aurora" aria-hidden="true"><i class="blob blob--1"></i><i class="blob blob--2"></i><i class="blob blob--3"></i></div>
+  <canvas class="dust" data-dust data-count="26" data-petals="10" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="hero__grid">
+    <div class="hero__copy" id="heroCopy">
+      <p class="eyebrow" data-reveal data-hero>✦ Joyería fina · Oro laminado de 18k</p>
+      <h1 class="hero__title" id="hero-title" data-reveal="mask" data-hero>
+        <span class="line"><span>El oro que</span></span>
+        <span class="line" style="--l:1"><span>te hace <em class="script gold-text">brillar</em></span></span>
+        <span class="line" style="--l:2"><span>todos los días.</span></span>
+      </h1>
+      <p class="hero__sub" data-reveal data-hero style="--d:.35s">Pulseras y aretes en oro laminado de 18k con diseños que se ven de lujo y hacen especial hasta un martes cualquiera.</p>
+      <div class="cta-row" data-reveal data-hero style="--d:.5s">
+        <a class="btn btn--primary" href="#contacto" data-wa data-magnetic data-msg="Hola, vi su página y quiero ver el catálogo de piezas de oro laminado 18k."><span class="btn__t">Quiero ver el catálogo</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+        <a class="btn btn--ghost" href="#coleccion"><span class="btn__t">Descubrir la colección</span><svg class="ico" aria-hidden="true"><use href="#arr"/></svg></a>
+      </div>
+      <ul class="badges" data-reveal data-hero style="--d:.65s">
+        <li>Oro laminado 18k</li><li>Pulseras y aretes</li><li>Para regalar</li>
+      </ul>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="stage__sway">
+        <div class="stage__enter" data-reveal="scale" data-hero style="--d:.2s">
+          <div class="stage__inner" id="stageInner">
+            <div class="ringtext" id="ringText" aria-hidden="true">
+              <svg viewBox="0 0 520 520"><defs><path id="rc" d="M260,260 m-222,0 a222,222 0 1,1 444,0 a222,222 0 1,1 -444,0"/></defs><text><textPath href="#rc" textLength="1385" lengthAdjust="spacing">ORO LAMINADO DE 18K ✦ JOYERÍA FINA BY VERÓNICA ✦ ORO LAMINADO DE 18K ✦ JOYERÍA FINA BY VERÓNICA ✦ </textPath></text></svg>
+            </div>
+
+            <div class="piece piece--b"><div class="piece__in" data-reveal="drop" data-hero style="--d:.7s"><div class="piece__f arch">
+              <img src="assets/img/arete-cuadros.jpg" width="512" height="532" alt="Arete colgante de oro laminado con tres cubos orgánicos en cascada" style="object-position:50% 45%">
+            </div></div></div>
+
+            <div class="piece piece--a"><div class="piece__in" data-reveal="drop" data-hero style="--d:.55s"><div class="piece__f arch arch--main">
+              <img src="assets/img/pulsera-charms.jpg" width="512" height="518" alt="Pulsera de oro laminado con caritas felices y un girasol esmaltado sobre una muñeca" fetchpriority="high" style="object-position:55% 45%">
+            </div></div></div>
+
+            <div class="piece piece--c"><div class="piece__in" data-reveal="drop" data-hero style="--d:.85s"><div class="piece__f circle">
+              <img src="assets/img/arete-argolla.jpg" width="512" height="532" alt="Argolla de oro laminado de textura torneada que atrapa la luz" style="object-position:50% 58%">
+            </div></div></div>
+
+            <div class="piece piece--d"><div class="piece__in" data-reveal="drop" data-hero style="--d:1s"><div class="piece__f capsule">
+              <img src="assets/img/pulsera-copos.jpg" width="512" height="518" alt="Pulsera de oro laminado con copos de nieve y aros dorados sobre una muñeca" style="object-position:40% 55%">
+            </div></div></div>
+
+            <div class="bead-ellipse" aria-hidden="true"><div class="bead-orbit"><i class="bead"></i></div></div>
+            <div class="sparkles" data-sparkles="8" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-ind" aria-hidden="true"><span>Desliza</span><i></i></div>
+</section>
+
+<!-- 2 · MARQUESINA -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__row">
+    <div class="marquee__track" data-marquee="-1">
+      <div class="marquee__group"><span>Oro laminado de 18k</span><b>✦</b><span>Pulseras</span><b>✦</b><span>Aretes</span><b>✦</b><span>Diseños con carácter</span><b>✦</b><span>Hechas para regalar</span><b>✦</b><span>Brilla sin esperar una ocasión</span><b>✦</b><span>Oro laminado de 18k</span><b>✦</b><span>Pulseras</span><b>✦</b><span>Aretes</span><b>✦</b></div>
+      <div class="marquee__group"><span>Oro laminado de 18k</span><b>✦</b><span>Pulseras</span><b>✦</b><span>Aretes</span><b>✦</b><span>Diseños con carácter</span><b>✦</b><span>Hechas para regalar</span><b>✦</b><span>Brilla sin esperar una ocasión</span><b>✦</b><span>Oro laminado de 18k</span><b>✦</b><span>Pulseras</span><b>✦</b><span>Aretes</span><b>✦</b></div>
+    </div>
+  </div>
+  <div class="marquee__row marquee__row--outline">
+    <div class="marquee__track marquee__track--rev" data-marquee="1">
+      <div class="marquee__group"><span>Brilla sin esperar una ocasión</span><b>✦</b><span>Hechas para regalar</span><b>✦</b><span>Diseños con carácter</span><b>✦</b><span>Aretes</span><b>✦</b><span>Pulseras</span><b>✦</b><span>Oro laminado de 18k</span><b>✦</b><span>Brilla sin esperar una ocasión</span><b>✦</b><span>Hechas para regalar</span><b>✦</b></div>
+      <div class="marquee__group"><span>Brilla sin esperar una ocasión</span><b>✦</b><span>Hechas para regalar</span><b>✦</b><span>Diseños con carácter</span><b>✦</b><span>Aretes</span><b>✦</b><span>Pulseras</span><b>✦</b><span>Oro laminado de 18k</span><b>✦</b><span>Brilla sin esperar una ocasión</span><b>✦</b><span>Hechas para regalar</span><b>✦</b></div>
+    </div>
+  </div>
+</div>
+
+<!-- 3 · MANIFIESTO -->
+<section class="manifest section" id="esencia" aria-labelledby="esencia-title">
+  <span class="crown crown--mark" id="crownMark" aria-hidden="true" data-parallax="0.12"></span>
+  <div class="branch branch--tl" data-reveal="fade" aria-hidden="true">
+    <svg viewBox="0 0 120 160" fill="none" stroke="#C9A24D" stroke-width="1.4" stroke-linecap="round"><path class="draw" pathLength="1" d="M10 10C30 50 40 100 60 150"/><path class="draw" pathLength="1" d="M28 48c-14-2-20-12-20-22 12 2 20 10 20 22zM40 80c-14-2-20-12-20-22 12 2 20 10 20 22zM52 114c-14-2-20-12-20-22 12 2 20 10 20 22zM30 62c12-4 22 0 26 10-12 4-22 0-26-10zM42 96c12-4 22 0 26 10-12 4-22 0-26-10z"/></svg>
+  </div>
+  <div class="branch branch--br" data-reveal="fade" aria-hidden="true">
+    <svg viewBox="0 0 120 160" fill="none" stroke="#C9A24D" stroke-width="1.4" stroke-linecap="round"><path class="draw" pathLength="1" d="M10 10C30 50 40 100 60 150"/><path class="draw" pathLength="1" d="M28 48c-14-2-20-12-20-22 12 2 20 10 20 22zM40 80c-14-2-20-12-20-22 12 2 20 10 20 22zM52 114c-14-2-20-12-20-22 12 2 20 10 20 22zM30 62c12-4 22 0 26 10-12 4-22 0-26-10zM42 96c12-4 22 0 26 10-12 4-22 0-26-10z"/></svg>
+  </div>
+
+  <div class="container manifest__grid">
+    <div class="manifest__text">
+      <p class="eyebrow" data-reveal id="esencia-title">✦ Nuestra esencia</p>
+      <p class="manifest__p" id="manifestP">No necesitas una ocasión especial para sentirte de lujo. Cada pieza de <span class="key">Joyería Fina by Verónica</span> lleva <span class="key">oro laminado de 18k</span> para que el <span class="key">brillo</span> te acompañe en lo cotidiano: en la oficina, en una cena, en un abrazo.</p>
+    </div>
+    <figure class="manifest__photo" data-parallax="0.2" id="manifestPhoto">
+      <div class="arch arch--frame"><img src="assets/img/pulsera-copos.jpg" width="512" height="518" loading="lazy" decoding="async" alt="Pulsera de oro laminado con copos de nieve y aros dorados sobre una muñeca" style="object-position:40% 55%"></div>
+    </figure>
+  </div>
+
+  <div class="container seals">
+    <article class="seal" data-reveal style="--d:0s">
+      <svg class="seal__ico" viewBox="0 0 64 64" fill="none" stroke="#C9A24D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="draw" pathLength="1" d="M18 8h28l10 14-24 34L8 22z"/><path class="draw" pathLength="1" d="M8 22h48M22 22l10 34 10-34M26 8l-4 14M38 8l4 14"/></svg>
+      <h3>Oro laminado de 18k</h3>
+      <p>El aspecto de la joyería fina, listo para usarse.</p>
+    </article>
+    <article class="seal" data-reveal style="--d:.12s">
+      <svg class="seal__ico" viewBox="0 0 64 64" fill="none" stroke="#C9A24D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="draw" pathLength="1" d="M32 6c2 14 8 20 22 22-14 2-20 8-22 22-2-14-8-20-22-22 14-2 20-8 22-22z"/><path class="draw" pathLength="1" d="M50 40c1 5 3 7 8 8-5 1-7 3-8 8-1-5-3-7-8-8 5-1 7-3 8-8z"/></svg>
+      <h3>Piezas con carácter</h3>
+      <p>De caritas felices a formas esculpidas.</p>
+    </article>
+    <article class="seal" data-reveal style="--d:.24s">
+      <svg class="seal__ico" viewBox="0 0 64 64" fill="none" stroke="#C9A24D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="draw" pathLength="1" d="M10 26h44v10H10zM14 36h36v20H14zM32 26v30"/><path class="draw" pathLength="1" d="M32 26c-6-14-18-12-14-4 3 5 14 4 14 4zM32 26c6-14 18-12 14-4-3 5-14 4-14 4z"/></svg>
+      <h3>Listas para regalar</h3>
+      <p>Porque un detalle bonito siempre dice algo.</p>
+    </article>
+  </div>
+
+  <div class="container center" data-reveal>
+    <a class="btn btn--primary" href="#contacto" data-wa data-magnetic data-msg="Hola, vi su página y quiero conocer más piezas de oro laminado 18k."><span class="btn__t">Quiero conocer más piezas</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+  </div>
+</section>
+
+<!-- 4 · COLECCIÓN -->
+<section class="gallery" id="coleccion" aria-labelledby="col-title">
+  <div class="gallery__sticky">
+    <div class="gallery__rail" id="rail" tabindex="0" aria-label="Colección de piezas, desliza para ver más">
+      <div class="panel panel--intro">
+        <p class="eyebrow" data-reveal>✦ La colección</p>
+        <h2 id="col-title" data-reveal="mask"><span class="line"><span>Cuatro piezas,</span></span><span class="line" style="--l:1"><span>mil formas de <em class="script gold-text">brillar</em>.</span></span></h2>
+        <p class="panel__lead" data-reveal style="--d:.2s">Desliza y encuentra la que combina contigo.</p>
+        <p class="swipe-hint" aria-hidden="true">Desliza <svg class="ico"><use href="#arr"/></svg></p>
+      </div>
+
+      <article class="panel" data-i="1">
+        <span class="panel__num" aria-hidden="true">01</span>
+        <div class="panel__img arch"><img src="assets/img/pulsera-copos.jpg" width="512" height="518" loading="eager" decoding="async" alt="Pulsera de oro laminado con copos de nieve y aros dorados sobre una muñeca" style="object-position:40% 55%"><svg class="burst" aria-hidden="true"><use href="#sp"/></svg></div>
+        <p class="panel__tag">Oro laminado 18k</p>
+        <h3>Pulsera Copos &amp; Aros</h3>
+        <p>Delicada y llena de detalle: copos de nieve y aros dorados sobre una cadena fina. Se luce sola o en pila.</p>
+        <a class="btn btn--primary btn--sm" href="#contacto" data-wa data-msg="Hola, me enamoré de la Pulsera Copos & Aros de oro laminado 18k. ¿Me compartes disponibilidad y detalles?"><span class="btn__t">Lo quiero</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+      </article>
+
+      <article class="panel" data-i="2">
+        <span class="panel__num" aria-hidden="true">02</span>
+        <div class="panel__img arch"><img src="assets/img/pulsera-charms.jpg" width="512" height="518" loading="eager" decoding="async" alt="Pulsera de oro laminado con caritas felices y un girasol esmaltado sobre una muñeca" style="object-position:55% 45%"><svg class="burst" aria-hidden="true"><use href="#sp"/></svg></div>
+        <p class="panel__tag">Oro laminado 18k</p>
+        <h3>Pulsera Charms Sonrisa</h3>
+        <p>Caritas felices y un girasol esmaltado cuelgan de una cadena de eslabones. Pura alegría para tu muñeca.</p>
+        <a class="btn btn--primary btn--sm" href="#contacto" data-wa data-msg="Hola, me enamoré de la Pulsera Charms Sonrisa de oro laminado 18k. ¿Me compartes disponibilidad y detalles?"><span class="btn__t">Lo quiero</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+      </article>
+
+      <article class="panel" data-i="3">
+        <span class="panel__num" aria-hidden="true">03</span>
+        <div class="panel__img arch"><img src="assets/img/arete-cuadros.jpg" width="512" height="532" loading="eager" decoding="async" alt="Arete colgante de oro laminado con tres cubos orgánicos en cascada" style="object-position:50% 45%"><svg class="burst" aria-hidden="true"><use href="#sp"/></svg></div>
+        <p class="panel__tag">Oro laminado 18k</p>
+        <h3>Aretes Cubos Orgánicos</h3>
+        <p>Tres formas esculpidas que caen en cascada. Para los días en que quieres que te volteen a ver.</p>
+        <a class="btn btn--primary btn--sm" href="#contacto" data-wa data-msg="Hola, me enamoré de los Aretes Cubos Orgánicos de oro laminado 18k. ¿Me compartes disponibilidad y detalles?"><span class="btn__t">Lo quiero</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+      </article>
+
+      <article class="panel" data-i="4">
+        <span class="panel__num" aria-hidden="true">04</span>
+        <div class="panel__img arch"><img src="assets/img/arete-argolla.jpg" width="512" height="532" loading="eager" decoding="async" alt="Argolla de oro laminado de textura torneada que atrapa la luz" style="object-position:50% 58%"><svg class="burst" aria-hidden="true"><use href="#sp"/></svg></div>
+        <p class="panel__tag">Oro laminado 18k</p>
+        <h3>Argolla Torneada</h3>
+        <p>Una argolla de oro de textura retorcida que atrapa la luz con cada movimiento.</p>
+        <a class="btn btn--primary btn--sm" href="#contacto" data-wa data-msg="Hola, me enamoré de la Argolla Torneada de oro laminado 18k. ¿Me compartes disponibilidad y detalles?"><span class="btn__t">Lo quiero</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+      </article>
+    </div>
+    <div class="gallery__hud" aria-hidden="true">
+      <span class="gallery__count"><b id="galCur">01</b> / 04</span>
+      <span class="gallery__bar"><i id="galBar"></i></span>
+    </div>
+  </div>
+</section>
+
+<div class="cue" aria-hidden="true"><span>Sigue bajando</span><svg class="ico"><use href="#arr"/></svg></div>
+
+<!-- 5 · PORTAL -->
+<section class="portal dark" id="portal" aria-labelledby="portal-title">
+  <div class="portal__sticky">
+    <div class="portal__window" id="portalWin">
+      <img class="portal__photo" id="portalPhoto" src="assets/img/arete-cuadros.jpg" width="512" height="532" loading="lazy" decoding="async" alt="Arete de oro laminado con tres cubos orgánicos visto de cerca" style="object-position:50% 45%">
+      <div class="portal__bg" id="portalBg"><canvas class="dust" data-dust data-tone="dark" data-count="26" data-petals="8" aria-hidden="true"></canvas></div>
+      <div class="portal__content">
+        <p class="eyebrow eyebrow--light pt" style="--k:0">✦ Mira de cerca</p>
+        <h2 id="portal-title" class="pt" style="--k:1">Cada eslabón, cada curva, hecha para <em class="gold-text">atrapar la luz</em>.</h2>
+        <p class="portal__p pt" style="--k:2">Acércate. El oro laminado de 18k tiene su mejor momento cuando se mueve contigo.</p>
+        <div class="fan pt" style="--k:3" aria-hidden="true">
+          <img src="assets/img/pulsera-copos.jpg" alt="" width="150" height="200" loading="lazy" style="--r:-9;--x:-1">
+          <img src="assets/img/arete-cuadros.jpg" alt="" width="150" height="200" loading="lazy" style="--r:0;--x:0">
+          <img src="assets/img/arete-argolla.jpg" alt="" width="150" height="200" loading="lazy" style="--r:9;--x:1">
+        </div>
+        <div class="pt" style="--k:4"><a class="btn btn--gold" href="#contacto" data-wa data-magnetic data-msg="Hola, estoy lista para brillar. Me gustaría ver sus piezas de oro laminado 18k."><span class="btn__t">Estoy lista para brillar</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · POR QUÉ -->
+<section class="why section" id="por-que" aria-labelledby="why-title">
+  <div class="container">
+    <header class="sec-head center">
+      <p class="eyebrow" data-reveal>✦ Por qué Joyería Fina by Verónica</p>
+      <h2 id="why-title" data-reveal="mask"><span class="line"><span>Hecha para <em class="script gold-text">enamorar</em></span></span></h2>
+    </header>
+    <div class="stack">
+      <article class="card" style="--bgc:#F6D5CF;--n:0">
+        <div class="card__txt" data-reveal="left">
+          <span class="card__n" aria-hidden="true">01</span>
+          <h3>Brillo de oro, todos los días</h3>
+          <p>Una lámina de oro de 18k viste cada pieza para darte el aspecto de la joyería fina en tu rutina diaria.</p>
+        </div>
+        <div class="card__vis" data-reveal="scale">
+          <svg viewBox="0 0 160 160" fill="none" stroke="#C9A24D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="draw" pathLength="1" d="M46 22h68l24 34-58 84L22 56z"/><path class="draw" pathLength="1" d="M22 56h116M54 56l26 84 26-84M62 22l-8 34M98 22l8 34"/></svg>
+          <div class="sparkles" data-sparkles="5" aria-hidden="true"></div>
+        </div>
+      </article>
+      <article class="card" style="--bgc:#F8E6C4;--n:1">
+        <div class="card__txt" data-reveal="left">
+          <span class="card__n" aria-hidden="true">02</span>
+          <h3>Diseños con personalidad</h3>
+          <p>Copos de nieve, girasoles, cubos esculpidos, argollas torneadas: piezas pensadas para destacar, no para esconderse.</p>
+        </div>
+        <div class="card__vis" data-reveal="scale">
+          <svg viewBox="0 0 160 160" fill="none" stroke="#C9A24D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="draw" pathLength="1" d="M80 14c4 36 18 50 54 54-36 4-50 18-54 54-4-36-18-50-54-54 36-4 50-18 54-54z"/><path class="draw" pathLength="1" d="M124 100c2 12 8 18 20 20-12 2-18 8-20 20-2-12-8-18-20-20 12-2 18-8 20-20z"/><path class="draw" pathLength="1" d="M34 112c1 8 5 12 13 13-8 1-12 5-13 13-1-8-5-12-13-13 8-1 12-5 13-13z"/></svg>
+          <div class="sparkles" data-sparkles="5" aria-hidden="true"></div>
+        </div>
+      </article>
+      <article class="card card--line" style="--bgc:#FBEDE8;--n:2">
+        <div class="card__txt" data-reveal="left">
+          <span class="card__n" aria-hidden="true">03</span>
+          <h3>El regalo que sí se recuerda</h3>
+          <p>Cumpleaños, aniversarios o un “porque sí”: un detalle dorado que dice justo lo que quieres decir.</p>
+        </div>
+        <div class="card__vis" data-reveal="scale">
+          <svg viewBox="0 0 160 160" fill="none" stroke="#C9A24D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="draw" pathLength="1" d="M22 58h116v26H22zM30 84h100v56H30zM80 58v82"/><path class="draw" pathLength="1" d="M80 58C66 20 34 24 44 46c8 14 36 12 36 12zM80 58c14-38 46-34 36-12-8 14-36 12-36 12z"/></svg>
+          <div class="sparkles" data-sparkles="5" aria-hidden="true"></div>
+        </div>
+      </article>
+    </div>
+    <div class="center" data-reveal>
+      <a class="btn btn--primary" href="#contacto" data-wa data-magnetic data-msg="Hola, quiero regalar (o regalarme) una pieza de oro laminado 18k. ¿Me ayudas a elegir?"><span class="btn__t">Quiero regalar (o regalarme) brillo</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · ORO 3D -->
+<section class="gold dark" id="oro" aria-labelledby="oro-title">
+  <div class="gold__sticky">
+    <canvas class="dust" data-dust data-tone="dark" data-count="26" data-petals="0" aria-hidden="true"></canvas>
+    <div class="gold__aura" aria-hidden="true"></div>
+    <header class="gold__head">
+      <p class="eyebrow eyebrow--light" data-reveal>✦ Oro laminado de 18k</p>
+      <h2 id="oro-title" data-reveal="mask"><span class="line"><span>El oro, explicado</span></span><span class="line" style="--l:1"><span><em class="script gold-text">sin letra chiquita</em></span></span></h2>
+    </header>
+
+    <div class="gold__stage">
+      <div class="torus" id="torus" aria-hidden="true">
+        <div class="torus__glow"></div>
+        <span class="torus__flat"></span>
+        <div class="torus__spin" id="torusSpin"><div class="torus__ring" id="torusRing"></div></div>
+      </div>
+      <div class="callouts" id="callouts">
+        <article class="callout callout--1"><i class="callout__line"></i><span class="callout__sp">✦</span><h3>Lámina de oro de 18k</h3><p>Una capa de oro de 18k reviste el núcleo metálico: aspecto de joyería fina, sin sentirse intocable.</p></article>
+        <article class="callout callout--2"><i class="callout__line"></i><span class="callout__sp">✦</span><h3>Formas con carácter</h3><p>Cubos orgánicos, eslabones y argollas torneadas con volumen y luz.</p></article>
+        <article class="callout callout--3"><i class="callout__line"></i><span class="callout__sp">✦</span><h3>Hechas para usarse</h3><p>Para la oficina, la cena o el regalo. Combínalas o déjalas brillar solas.</p></article>
+      </div>
+    </div>
+
+    <div class="gold__foot" data-reveal>
+      <a class="btn btn--ghost btn--ghost-gold" href="#contacto" data-wa data-msg="Hola, tengo dudas sobre el oro laminado de 18k."><span class="btn__t">Resolver mis dudas por WhatsApp</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+      <p>¿Cómo cuidarla? Pregúntanos y te contamos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · MOMENTOS -->
+<section class="moments-sec section" id="momentos" aria-labelledby="mom-title">
+  <div class="container">
+    <header class="sec-head">
+      <p class="eyebrow" data-reveal>✦ Momentos</p>
+      <h2 id="mom-title" data-reveal="mask"><span class="line"><span>¿Para qué <em class="script gold-text">momento</em> es?</span></span></h2>
+    </header>
+    <ul class="moments" id="moments">
+      <li class="moment" data-reveal="line" data-img="0">
+        <button class="moment__head" type="button" aria-expanded="false" aria-controls="m1"><span class="moment__n">01</span><span class="moment__t">Para tu día a día</span><span class="moment__arr" aria-hidden="true">↗</span></button>
+        <div class="moment__body" id="m1"><div><img src="assets/img/pulsera-copos.jpg" width="512" height="518" loading="lazy" decoding="async" alt="Pulsera de oro laminado con copos de nieve y aros dorados sobre una muñeca" style="object-position:40% 55%"><p>Pulseras que combinan con todo.</p></div></div>
+      </li>
+      <li class="moment" data-reveal="line" data-img="1">
+        <button class="moment__head" type="button" aria-expanded="false" aria-controls="m2"><span class="moment__n">02</span><span class="moment__t">Para una cita</span><span class="moment__arr" aria-hidden="true">↗</span></button>
+        <div class="moment__body" id="m2"><div><img src="assets/img/arete-cuadros.jpg" width="512" height="532" loading="lazy" decoding="async" alt="Arete colgante de oro laminado con tres cubos orgánicos en cascada" style="object-position:50% 45%"><p>Aretes con presencia que enmarcan tu mirada.</p></div></div>
+      </li>
+      <li class="moment" data-reveal="line" data-img="2">
+        <button class="moment__head" type="button" aria-expanded="false" aria-controls="m3"><span class="moment__n">03</span><span class="moment__t">Para regalar</span><span class="moment__arr" aria-hidden="true">↗</span></button>
+        <div class="moment__body" id="m3"><div><img src="assets/img/pulsera-charms.jpg" width="512" height="518" loading="lazy" decoding="async" alt="Pulsera de oro laminado con caritas felices y un girasol esmaltado" style="object-position:55% 45%"><p>Una pulsera con sonrisa para quien quieres.</p></div></div>
+      </li>
+      <li class="moment" data-reveal="line" data-img="3">
+        <button class="moment__head" type="button" aria-expanded="false" aria-controls="m4"><span class="moment__n">04</span><span class="moment__t">Para ti, porque sí</span><span class="moment__arr" aria-hidden="true">↗</span></button>
+        <div class="moment__body" id="m4"><div><img src="assets/img/arete-argolla.jpg" width="512" height="532" loading="lazy" decoding="async" alt="Argolla de oro laminado de textura torneada" style="object-position:50% 58%"><p>Una argolla de oro. Sin razón. Sin culpa.</p></div></div>
+      </li>
+    </ul>
+    <div class="center" data-reveal>
+      <a class="btn btn--primary" href="#contacto" data-wa data-magnetic data-msg="Hola, ayúdame a elegir un regalo de oro laminado 18k, por favor."><span class="btn__t">Ayúdame a elegir mi regalo</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+    </div>
+  </div>
+  <div class="moments__preview" id="momPreview" aria-hidden="true">
+    <div class="arch">
+      <img src="assets/img/pulsera-copos.jpg" alt="" width="260" height="340" loading="lazy" style="object-position:40% 55%">
+      <img src="assets/img/arete-cuadros.jpg" alt="" width="260" height="340" loading="lazy" style="object-position:50% 45%">
+      <img src="assets/img/pulsera-charms.jpg" alt="" width="260" height="340" loading="lazy" style="object-position:55% 45%">
+      <img src="assets/img/arete-argolla.jpg" alt="" width="260" height="340" loading="lazy" style="object-position:50% 58%">
+    </div>
+  </div>
+</section>
+
+<!-- 9 · CATÁLOGO -->
+<section class="catalog section" id="catalogo" aria-labelledby="cat-title">
+  <div class="container catalog__grid">
+    <div class="poster" id="poster" data-reveal="scale">
+      <div class="poster__card" id="posterCard">
+        <img src="assets/img/coleccion-poster.jpg" width="1280" height="1600" loading="lazy" decoding="async" alt="Póster de la colección de Joyería Fina by Verónica con pulseras y aretes de oro laminado 18k">
+        <span class="poster__light" aria-hidden="true"></span>
+        <span class="poster__shine" aria-hidden="true"></span>
+      </div>
+      <i class="petal petal--1"></i><i class="petal petal--2"></i><i class="petal petal--3"></i><i class="petal petal--4"></i><i class="petal petal--5"></i><i class="petal petal--6"></i>
+      <div class="sparkles" data-sparkles="6" aria-hidden="true"></div>
+      <div class="stamp" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="sc" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#sc" textLength="285">ORO LAMINADO ✦ ORO LAMINADO ✦ </textPath></text></svg><b>18k</b></div>
+    </div>
+    <div class="catalog__txt">
+      <p class="eyebrow" data-reveal>✦ El catálogo</p>
+      <h2 id="cat-title" data-reveal="mask"><span class="line"><span>Mira todo lo que</span></span><span class="line" style="--l:1"><span>tenemos <em class="script gold-text">para ti</em></span></span></h2>
+      <p class="catalog__p" data-reveal style="--d:.15s">Estas son algunas de nuestras piezas. Escríbenos y te mostramos más fotos y las piezas disponibles.</p>
+      <ul class="checks" data-reveal style="--d:.25s">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A24D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="draw" pathLength="1" cx="12" cy="12" r="10"/><path class="draw" pathLength="1" d="M7 12.5l3.2 3.2L17 9"/></svg>Pulseras y aretes en oro laminado de 18k</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A24D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="draw" pathLength="1" cx="12" cy="12" r="10"/><path class="draw" pathLength="1" d="M7 12.5l3.2 3.2L17 9"/></svg>Fotos de las piezas</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#C9A24D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="draw" pathLength="1" cx="12" cy="12" r="10"/><path class="draw" pathLength="1" d="M7 12.5l3.2 3.2L17 9"/></svg>Te ayudamos a elegir según la ocasión</li>
+      </ul>
+      <div data-reveal style="--d:.35s">
+        <a class="btn btn--primary" href="#contacto" data-wa data-magnetic data-msg="Hola, vi su página y me gustaría ver más fotos de piezas de oro laminado 18k."><span class="btn__t">Quiero ver más piezas</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · CÓMO PEDIR -->
+<section class="steps-sec section" id="como-pedir" aria-labelledby="steps-title">
+  <div class="container">
+    <header class="sec-head center">
+      <p class="eyebrow" data-reveal>✦ Cómo pedir</p>
+      <h2 id="steps-title" data-reveal="mask"><span class="line"><span>Tres pasos y a <em class="script gold-text">brillar</em></span></span></h2>
+    </header>
+    <ol class="steps" id="steps">
+      <svg class="steps__svg steps__svg--v" viewBox="0 0 2 100" preserveAspectRatio="none" aria-hidden="true"><path class="steps__base" d="M1 0V100" vector-effect="non-scaling-stroke"/><path class="steps__draw" pathLength="1" d="M1 0V100" vector-effect="non-scaling-stroke"/></svg>
+      <svg class="steps__svg steps__svg--h" viewBox="0 0 100 2" preserveAspectRatio="none" aria-hidden="true"><path class="steps__base" d="M0 1H100" vector-effect="non-scaling-stroke"/><path class="steps__draw" pathLength="1" d="M0 1H100" vector-effect="non-scaling-stroke"/></svg>
+      <li class="step" data-reveal><span class="step__node"><b>01</b><i class="sparkles" data-sparkles="3"></i></span><h3>Elige lo que te enamore</h3><p>Recorre la colección y marca tu favorita.</p></li>
+      <li class="step" data-reveal style="--d:.12s"><span class="step__node"><b>02</b><i class="sparkles" data-sparkles="3"></i></span><h3>Escríbenos por WhatsApp</h3><p>Cuéntanos qué pieza te gustó y te damos disponibilidad y detalles.</p></li>
+      <li class="step" data-reveal style="--d:.24s"><span class="step__node"><b>03</b><i class="sparkles" data-sparkles="3"></i></span><h3>Recíbela y estrénala</h3><p>Te contamos cómo recibirla y listo: a brillar.</p></li>
+    </ol>
+    <div class="center" data-reveal>
+      <a class="btn btn--primary" href="#contacto" data-wa data-magnetic data-msg="Hola, quiero empezar mi pedido de joyería de oro laminado 18k."><span class="btn__t">Empezar mi pedido</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · PREGUNTAS -->
+<section class="faq section" id="preguntas" aria-labelledby="faq-title">
+  <div class="container container--narrow">
+    <header class="sec-head center">
+      <p class="eyebrow" data-reveal>✦ Preguntas</p>
+      <h2 id="faq-title" data-reveal="mask"><span class="line"><span>Antes de <em class="script gold-text">enamorarte</em></span></span></h2>
+    </header>
+    <div class="faq__list" id="faqList" data-reveal>
+      <div class="faq__item"><h3><button type="button" aria-expanded="false" aria-controls="fa1" id="fq1"><span>¿Qué es el oro laminado de 18k?</span><i aria-hidden="true"></i></button></h3><div class="faq__a" id="fa1" role="region" aria-labelledby="fq1"><div><p>Es una lámina de oro de 18k sobre un núcleo metálico: el aspecto de la joyería fina en piezas pensadas para usarse.</p></div></div></div>
+      <div class="faq__item"><h3><button type="button" aria-expanded="false" aria-controls="fa2" id="fq2"><span>¿Cómo hago mi pedido?</span><i aria-hidden="true"></i></button></h3><div class="faq__a" id="fa2" role="region" aria-labelledby="fq2"><div><p>Escríbenos por WhatsApp con la pieza que te gustó y te ayudamos paso a paso.</p></div></div></div>
+      <div class="faq__item"><h3><button type="button" aria-expanded="false" aria-controls="fa3" id="fq3"><span>¿Cuánto cuestan las piezas?</span><i aria-hidden="true"></i></button></h3><div class="faq__a" id="fa3" role="region" aria-labelledby="fq3"><div><p>Cada pieza tiene su precio. Escríbenos y te compartimos el de tu favorita.</p></div></div></div>
+      <div class="faq__item"><h3><button type="button" aria-expanded="false" aria-controls="fa4" id="fq4"><span>¿Hacen envíos o venta por mayoreo?</span><i aria-hidden="true"></i></button></h3><div class="faq__a" id="fa4" role="region" aria-labelledby="fq4"><div><p>Pregúntanos por WhatsApp y te confirmamos las opciones.</p></div></div></div>
+      <div class="faq__item"><h3><button type="button" aria-expanded="false" aria-controls="fa5" id="fq5"><span>¿Cómo cuido mi joyería?</span><i aria-hidden="true"></i></button></h3><div class="faq__a" id="fa5" role="region" aria-labelledby="fq5"><div><p>Escríbenos y te damos recomendaciones para que tu brillo dure más.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · CONTACTO -->
+<section class="contact dark" id="contacto" aria-labelledby="contact-title">
+  <canvas class="dust" data-dust data-tone="dark" data-count="26" data-petals="10" aria-hidden="true"></canvas>
+  <div class="gold__aura" aria-hidden="true"></div>
+  <div class="container contact__grid">
+    <div class="contact__txt">
+      <span class="crown crown--contact" aria-hidden="true" data-reveal="fade"></span>
+      <h2 id="contact-title" data-reveal="mask"><span class="line"><span>¿Cuál será</span></span><span class="line" style="--l:1"><span>tu <em class="script gold-text">favorita</em>?</span></span></h2>
+      <p class="contact__p" data-reveal style="--d:.15s">Cuéntanos qué pieza te enamoró y te respondemos por WhatsApp.</p>
+      <div data-reveal style="--d:.25s">
+        <a class="btn btn--gold btn--lg" href="#contacto" data-wa data-magnetic data-msg="Hola, vi su página y quiero mi pieza de oro laminado 18k."><span class="btn__t">Quiero mi pieza por WhatsApp</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+        <p class="contact__tel">WhatsApp: <a href="tel:+527444522913">+52 744 452 2913</a></p>
+      </div>
+    </div>
+    <div class="contact__card" data-reveal="right">
+      <form id="waForm" novalidate>
+        <div class="field">
+          <label for="f-nombre">Nombre</label>
+          <input id="f-nombre" name="nombre" type="text" autocomplete="name" required placeholder="¿Cómo te llamas?">
+          <p class="field__err" id="err-nombre" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="f-pieza">¿Qué pieza te llamó la atención?</label>
+          <select id="f-pieza" name="pieza">
+            <option>Pulsera Copos &amp; Aros</option>
+            <option>Pulsera Charms Sonrisa</option>
+            <option>Aretes Cubos Orgánicos</option>
+            <option>Argolla Torneada</option>
+            <option selected>Quiero ver todo el catálogo</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">Cuéntanos más (opcional)</label>
+          <textarea id="f-msg" name="mensaje" rows="3" placeholder="Para quién es, qué ocasión, qué estilo te gusta…"></textarea>
+        </div>
+        <button class="btn btn--gold btn--block" type="submit" id="waSubmit"><span class="btn__t">Quiero mi pieza por WhatsApp</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></button>
+        <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer dark" id="footer">
+  <div class="wordmark" id="wordmark" aria-hidden="true"><span>Joyería Fina</span><span>by Verónica</span></div>
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <span class="crown crown--sm" aria-hidden="true"></span>
+      <p><b>Joyería Fina</b> <i>by Verónica</i></p>
+      <p class="footer__muted">Oro laminado de 18k</p>
+    </div>
+    <nav class="footer__nav" aria-label="Pie de página">
+      <a href="#coleccion">Colección</a><a href="#oro">Oro 18k</a><a href="#momentos">Momentos</a><a href="#como-pedir">Cómo pedir</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a>
+    </nav>
+    <div class="footer__wa">
+      <p class="footer__muted">¿Te ayudamos a elegir?</p>
+      <a class="btn btn--ghost btn--ghost-gold btn--sm" href="#contacto" data-wa data-msg="Hola, vi su página y me gustaría ver sus piezas de oro laminado 18k."><span class="btn__t">Escríbenos por WhatsApp</span><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+    </div>
+  </div>
+  <div class="container footer__bar">
+    <p>© 2026 Joyería Fina by Verónica. Todos los derechos reservados.</p>
+    <button type="button" class="totop" id="toTop">Volver arriba ↑</button>
+  </div>
+</footer>
+</div>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="wa-float" id="waFloat" href="#contacto" data-wa data-msg="Hola, vi su página y me gustaría ver sus piezas de oro laminado 18k." aria-label="Escribir por WhatsApp">
+  <span class="wa-float__ring"></span><span class="wa-float__ring wa-float__ring--2"></span>
+  <svg class="ico" aria-hidden="true"><use href="#wa"/></svg>
+  <span class="wa-float__bubble" id="waBubble" aria-hidden="true">¿Te ayudo a elegir?</span>
+</a>
+
+<script src="script.js" defer></script>
+</body>
+</html>
